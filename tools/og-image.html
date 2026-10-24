@@ -1,0 +1,80 @@
+<!doctype html>
+<!--
+  Source for assets/og-image.png (the LinkedIn / social share preview).
+  Regenerate after editing:
+  chrome --headless=new --hide-scrollbars --window-size=1200,630 --screenshot=assets/og-image.png tools/og-image.html
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>OG image</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; }
+    html, body { width: 1200px; height: 630px; overflow: hidden; }
+    body {
+      position: relative;
+      background: #0b0d12;
+      color: #e9ecf2;
+      font-family: "Inter", system-ui, sans-serif;
+      padding: 72px 80px;
+      display: flex;
+      flex-direction: column;
+    }
+    .blob { position: absolute; border-radius: 50%; filter: blur(90px); }
+    .b1 { width: 520px; height: 520px; background: #8b6cff; opacity: 0.5; top: -200px; left: -160px; }
+    .b2 { width: 480px; height: 480px; background: #22d3ee; opacity: 0.3; bottom: -220px; right: -120px; }
+    .grid {
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px);
+      background-size: 60px 60px;
+      -webkit-mask-image: radial-gradient(ellipse 80% 70% at 40% 40%, #000 30%, transparent 85%);
+    }
+    .content { position: relative; display: flex; flex-direction: column; height: 100%; }
+    .top { display: flex; align-items: center; gap: 16px; }
+    .mark {
+      width: 64px; height: 64px; border-radius: 18px;
+      display: grid; place-items: center;
+      background: linear-gradient(120deg, #8b6cff, #22d3ee);
+      font-family: "Space Grotesk"; font-weight: 700; font-size: 26px; color: #fff;
+    }
+    .pill {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 8px 18px; border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.16); background: rgba(20,24,34,.8);
+      font-size: 20px; color: #b4bccb;
+    }
+    .dot { width: 10px; height: 10px; border-radius: 50%; background: #34d399; }
+    h1 {
+      margin-top: 52px;
+      font-family: "Space Grotesk"; font-weight: 700; font-size: 92px; line-height: 1; letter-spacing: -0.03em;
+    }
+    .grad { background: linear-gradient(120deg, #8b6cff, #22d3ee); -webkit-background-clip: text; color: transparent; }
+    .role { margin-top: 22px; font-size: 34px; font-weight: 500; color: #b4bccb; }
+    .chips { margin-top: auto; display: flex; gap: 12px; flex-wrap: wrap; }
+    .chips span {
+      padding: 10px 18px; border-radius: 10px;
+      background: rgba(26,31,43,.9); border: 1px solid rgba(255,255,255,.1);
+      font-family: "JetBrains Mono"; font-size: 21px; color: #e9ecf2;
+    }
+  </style>
+</head>
+<body>
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="grid"></div>
+  <div class="content">
+    <div class="top">
+      <div class="mark">OM</div>
+      <div class="pill"><span class="dot"></span>Software Developer Trainee at HANSA-FLEX</div>
+    </div>
+    <h1>Omkar <span class="grad">Malwadkar</span></h1>
+    <p class="role">Software Developer · Frontend &amp; Full-Stack</p>
+    <div class="chips">
+      <span>Next.js</span><span>React</span><span>Payload CMS</span><span>Frappe</span><span>Java</span><span>Azure</span>
+    </div>
+  </div>
+</body>
+</html>

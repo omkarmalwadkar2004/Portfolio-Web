@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Omkar Malwadkar · Software Developer</title>
+  <meta name="description" content="Omkar Malwadkar is a software developer building content-driven web platforms with Next.js, React, Payload CMS and Frappe. Computer Engineering graduate, AZ-900 certified." />
+  <meta name="author" content="Omkar Malwadkar" />
+  <meta name="theme-color" content="#0b0d12" />
+
+  <!-- Open Graph / LinkedIn share preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Omkar Malwadkar · Software Developer" />
+  <meta property="og:description" content="Next.js · React · Payload CMS · Frappe · Java. Building fast, SEO-friendly web platforms." />
+  <!-- LinkedIn needs absolute URLs: after deploying, replace "assets/og-image.png" with
+       "https://YOUR-DOMAIN/assets/og-image.png" and add <meta property="og:url" content="https://YOUR-DOMAIN/" /> -->
+  <meta property="og:image" content="assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Omkar Malwadkar, Software Developer: Next.js, React, Payload CMS, Frappe, Java, Azure" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Omkar Malwadkar · Software Developer" />
+  <meta name="twitter:image" content="assets/og-image.png" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c5cff'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3EOM%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script>
+    // Apply saved theme before paint to avoid a flash
+    document.documentElement.classList.add('js');
+    try {
+      var t = localStorage.getItem('theme');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Omkar Malwadkar",
+    "jobTitle": "Software Developer Trainee",
+    "worksFor": { "@type": "Organization", "name": "HANSA-FLEX Business Services" },
+    "alumniOf": "Sinhgad Institute of Technology, Lonavala",
+    "email": "mailto:omkarmalwatkar@gmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/omkar-malwadkar-462258253",
+      "https://github.com/omkarmalwadkar2004"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__logo" aria-label="Omkar Malwadkar, back to top">
+        <span class="logo-mark">OM</span>
+        <span class="nav__name">Omkar Malwadkar</span>
+      </a>
+
+      <nav class="nav__links" id="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light and dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="assets/Omkar_Malwadkar_Resume.pdf" class="btn btn--small btn--primary nav__resume" download>Résumé</a>
+        <button class="icon-btn nav__burger" id="nav-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="blob blob--1"></div>
+        <div class="blob blob--2"></div>
+        <div class="grid-overlay"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__text reveal">
+          <p class="status-pill"><span class="dot"></span> Software Developer Trainee at HANSA-FLEX</p>
+          <h1 class="hero__title">
+            Hi, I'm <span class="gradient-text">Omkar Malwadkar</span>.<br />
+            I build <span class="rotator" id="rotator" aria-live="polite">content-driven websites</span>.
+          </h1>
+          <p class="hero__lead">
+            Software developer working with <strong>Next.js, React, Payload CMS and Frappe</strong>.
+            I build production websites and LMS features, and I care about SEO,
+            localization and quality across the frontend.
+          </p>
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">
+              View my work
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/omkar-malwadkar-462258253" class="btn btn--ghost" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/omkarmalwadkar2004" class="btn btn--ghost" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></svg>
+              GitHub
+            </a>
+          </div>
+
+          <dl class="stats">
+            <div><dt>Industry roles</dt><dd>2</dd></div>
+            <div><dt>Shipped projects</dt><dd>3</dd></div>
+            <div><dt>B.E. CGPA</dt><dd>8.20</dd></div>
+            <div><dt>Microsoft certified</dt><dd>AZ-900</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero__card reveal">
+          <figure class="portrait">
+            <div class="portrait__frame">
+              <img src="assets/profile-bw.webp" width="640" height="800" alt="Portrait of Omkar Malwadkar"
+                   fetchpriority="high"
+                   onerror="this.closest('.portrait').classList.add('is-missing'); this.remove();" />
+              <img class="portrait__color" src="assets/profile-color.webp" width="640" height="800" alt="" aria-hidden="true" loading="lazy" />
+              <span class="portrait__fallback" aria-hidden="true">OM</span>
+            </div>
+            <figcaption class="sr-only">Omkar Malwadkar</figcaption>
+            <span class="float-chip float-chip--1" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg> Next.js · React
+            </span>
+            <span class="float-chip float-chip--2" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg> Payload CMS
+            </span>
+            <span class="float-chip float-chip--3" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14.5L7 22l5-3 5 3-1.5-7.5"/></svg> AZ-900
+            </span>
+          </figure>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section"><span></span></a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">01 · About</p>
+          <h2>Frontend-focused, full-stack capable.</h2>
+        </header>
+
+        <div class="about">
+          <div class="about__text reveal">
+            <p>
+              I'm a <strong>Computer Engineering graduate</strong> from Sinhgad Institute of Technology, Lonavala
+              (CGPA 8.20), now working as a <strong>Software Developer Trainee at HANSA-FLEX Business Services</strong>.
+              My day-to-day is building and maintaining HANSA-FLEX websites with Payload CMS and Next.js, and
+              contributing to a Frappe-based learning management system.
+            </p>
+            <p>
+              Before that, at <strong>Custosnet AI</strong>, I built and launched a cybersecurity awareness website,
+              where my changes improved SEO and cut bounce rate by 20%. Outside work I've built full-stack projects
+              with React, PHP and MySQL, and with Java and SQL.
+            </p>
+            <p>
+              I like work where design, performance and content structure all matter:
+              pages that load fast, rank well, work in every language they need to, and are easy for content
+              teams to update.
+            </p>
+          <div class="code-card about__code" aria-hidden="true">
+            <div class="code-card__bar">
+              <span></span><span></span><span></span>
+              <em>omkar.ts</em>
+            </div>
+<pre><code><span class="k">const</span> <span class="v">omkar</span> = {
+  <span class="p">role</span>: <span class="s">"Software Developer Trainee"</span>,
+  <span class="p">company</span>: <span class="s">"HANSA-FLEX"</span>,
+  <span class="p">stack</span>: [
+    <span class="s">"Next.js"</span>, <span class="s">"React"</span>,
+    <span class="s">"Payload CMS"</span>, <span class="s">"Frappe"</span>
+  ],
+  <span class="p">backend</span>: [<span class="s">"Java"</span>, <span class="s">"Spring Boot"</span>, <span class="s">"SQL"</span>],
+  <span class="p">cloud</span>: [<span class="s">"Azure"</span>, <span class="s">"AWS"</span>],
+  <span class="p">cares</span>: [<span class="s">"SEO"</span>, <span class="s">"i18n"</span>, <span class="s">"quality"</span>],
+};
+
+<span class="v">omkar</span>.<span class="f">build</span>(<span class="s">"something great"</span>); <span class="c">// 🚀</span></code></pre>
+          </div>
+          </div>
+
+          <ul class="about__cards">
+            <li class="mini-card reveal">
+              <div class="mini-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></div>
+              <h3>Modern frontend</h3>
+              <p>React and Next.js interfaces that are responsive, accessible and built from reusable components.</p>
+            </li>
+            <li class="mini-card reveal">
+              <div class="mini-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+              <h3>Headless CMS</h3>
+              <p>Payload CMS collections, content structures and page templates that content teams can work with.</p>
+            </li>
+            <li class="mini-card reveal">
+              <div class="mini-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+              <h3>SEO &amp; localization</h3>
+              <p>Technical SEO checks, clean content structure, and multi-language site requirements.</p>
+            </li>
+            <li class="mini-card reveal">
+              <div class="mini-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-4"/><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+              <h3>Quality &amp; testing</h3>
+              <p>Web testing and QA across features to find, debug and fix issues before users hit them.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">02 · Experience</p>
+          <h2>Where I've worked.</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <div class="timeline__marker"></div>
+            <article class="job">
+              <header class="job__head">
+                <div>
+                  <h3>Software Developer Trainee</h3>
+                  <p class="job__org">HANSA-FLEX Business Services</p>
+                </div>
+                <p class="job__date"><span class="badge badge--live">Current</span> Aug 2026 – Present</p>
+              </header>
+              <ul class="job__points">
+                <li>Build and maintain content-driven HANSA-FLEX websites with <strong>Payload CMS, React.js and Next.js</strong>, including CMS content structures and page templates.</li>
+                <li>Develop and refine frontend features, and contribute to <strong>Frappe-based LMS</strong> development and integrations.</li>
+                <li>Investigate and fix website issues through web testing and quality checks across features.</li>
+                <li>Support <strong>SEO and localization</strong> requirements, including content structure and technical checks.</li>
+              </ul>
+              <ul class="tags">
+                <li>Payload CMS</li><li>Next.js</li><li>React.js</li><li>Frappe</li><li>REST APIs</li><li>SEO</li><li>i18n</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__marker"></div>
+            <article class="job">
+              <header class="job__head">
+                <div>
+                  <h3>Frontend Ops Intern</h3>
+                  <p class="job__org">Custosnet AI Pvt. Ltd. · Bangalore</p>
+                </div>
+                <p class="job__date">Nov 2024 – Jan 2025</p>
+              </header>
+              <ul class="job__points">
+                <li>Developed and deployed a website that teaches users about <strong>cybersecurity scams</strong>.</li>
+                <li>Designed dynamic Home, Blog, About and Contact pages to improve navigation and user interaction.</li>
+                <li>Added dynamic features that improved engagement and <strong>reduced bounce rate by 20%</strong>.</li>
+                <li>Improved SEO, bringing in 20+ visitors during the test phase, and started REST API integration for content flow.</li>
+              </ul>
+              <ul class="tags">
+                <li>Wix</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>REST APIs</li><li>SEO</li>
+              </ul>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">03 · Projects</p>
+          <h2>Things I've built.</h2>
+          <p class="section__sub">A mix of full-stack web, desktop and security-focused work.</p>
+        </header>
+
+        <div class="projects">
+          <article class="project reveal">
+            <a class="project__visual project__visual--photo" href="https://omiisphotography2004.netlify.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <div class="mock">
+                <div class="mock__bar"><span></span><span></span><span></span><em>omiisphotography2004.netlify.app</em></div>
+                <img class="mock__shot" src="assets/projects/photographer.webp" width="960" height="600" loading="lazy" alt="" />
+              </div>
+            </a>
+            <div class="project__body">
+              <p class="project__meta">Full-stack · Mar – Apr 2025</p>
+              <h3>Photographer &amp; Filmmaker Web App</h3>
+              <p>A full-stack portfolio site for a photographer, with a categorized gallery, About page and a
+                working contact form. PHP endpoints store feedback in MySQL using an MVC structure. Deployed to a live domain.</p>
+              <ul class="tags">
+                <li>React.js</li><li>Node.js</li><li>PHP</li><li>Tailwind CSS</li><li>MySQL</li><li>React Router</li>
+              </ul>
+              <div class="project__links">
+                <a href="https://omiisphotography2004.netlify.app/" target="_blank" rel="noopener" class="link-arrow">Live site</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__visual project__visual--air" aria-hidden="true">
+              <div class="mock">
+                <div class="mock__bar"><span></span><span></span><span></span></div>
+                <div class="mock__body mock__body--ticket">
+                  <div class="ticket">
+                    <b>PNQ</b>
+                    <svg viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
+                    <b>BLR</b>
+                  </div>
+                  <div class="ticket__metric">−30% <small>booking time</small></div>
+                </div>
+              </div>
+            </div>
+            <div class="project__body">
+              <p class="project__meta">Java desktop app · May – Jul 2025</p>
+              <h3>Airline Reservation System</h3>
+              <p>A reservation system covering ticket booking, flight scheduling, customer management and
+                login. I optimized the SQL queries, which <strong>cut booking processing time by about 30%</strong>.</p>
+              <ul class="tags">
+                <li>Java</li><li>MySQL</li><li>NetBeans</li><li>SQL optimization</li>
+              </ul>
+              <div class="project__links">
+                <a href="https://github.com/omkarmalwadkar2004/Airline_RS" target="_blank" rel="noopener" class="link-arrow">Source code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <a class="project__visual project__visual--sec" href="https://rainakrish97.wixsite.com/torch-secure" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <div class="mock">
+                <div class="mock__bar"><span></span><span></span><span></span><em>torch-secure</em></div>
+                <img class="mock__shot" src="assets/projects/torch-secure.webp" width="960" height="568" loading="lazy" alt="" />
+              </div>
+            </a>
+            <div class="project__body">
+              <p class="project__meta">Security website · Nov – Dec 2025</p>
+              <h3>Torch Secure</h3>
+              <p>Interactive content sections and clearer navigation for a security-focused website, with
+                custom HTML, CSS and JavaScript. Also improved performance, authentication flows and on-page SEO.</p>
+              <ul class="tags">
+                <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Wix</li><li>SEO</li>
+              </ul>
+              <div class="project__links">
+                <a href="https://rainakrish97.wixsite.com/torch-secure" target="_blank" rel="noopener" class="link-arrow">Live site</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="more reveal">
+          More on GitHub:
+          <a href="https://github.com/omkarmalwadkar2004" target="_blank" rel="noopener" class="link-arrow">github.com/omkarmalwadkar2004</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">04 · Skills</p>
+          <h2>My toolkit.</h2>
+        </header>
+
+        <div class="skills">
+          <div class="skill-group reveal">
+            <h3>Frontend</h3>
+            <ul class="chips">
+              <li>React.js</li><li>Next.js</li><li>JavaScript (ES6+)</li><li>HTML5</li><li>CSS3</li><li>Tailwind CSS</li><li>Responsive Design</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Backend</h3>
+            <ul class="chips">
+              <li>Java 8</li><li>Spring Boot</li><li>Spring MVC</li><li>Node.js</li><li>PHP</li><li>Python</li><li>REST APIs</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3>CMS &amp; Platforms</h3>
+            <ul class="chips">
+              <li>Payload CMS</li><li>Frappe</li><li>Wix</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Databases</h3>
+            <ul class="chips">
+              <li>MySQL</li><li>PostgreSQL</li><li>SQL</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Cloud &amp; DevOps</h3>
+            <ul class="chips">
+              <li>Microsoft Azure</li><li>AWS EC2</li><li>CI/CD</li><li>GitHub Actions</li><li>Azure DevOps</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Practices</h3>
+            <ul class="chips">
+              <li>SEO</li><li>Localization</li><li>Web Testing</li><li>MVC</li><li>OOP</li><li>DBMS</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION & CERTS ============ -->
+    <section class="section" id="education">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">05 · Education &amp; Certifications</p>
+          <h2>Education and certifications.</h2>
+        </header>
+
+        <div class="edu">
+          <div class="edu__col">
+            <article class="edu-card reveal">
+              <div class="edu-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div>
+              <div>
+                <h3>B.E. in Computer Engineering</h3>
+                <p class="edu-card__org">Sinhgad Institute of Technology, Lonavala, Pune</p>
+                <p class="edu-card__meta"><span>CGPA 8.20</span><span>2026</span></p>
+              </div>
+            </article>
+            <article class="edu-card reveal">
+              <div class="edu-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div>
+              <div>
+                <h3>HSC (PCM), MSBSHSE</h3>
+                <p class="edu-card__org">Spring Dales Jr. College, Aurangabad</p>
+                <p class="edu-card__meta"><span>78.67%</span><span>2022</span></p>
+              </div>
+            </article>
+          </div>
+
+          <div class="edu__col">
+            <article class="edu-card edu-card--cert reveal">
+              <div class="edu-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14.5L7 22l5-3 5 3-1.5-7.5"/></svg></div>
+              <div>
+                <h3>Microsoft Azure Fundamentals (AZ-900)</h3>
+                <p class="edu-card__org">Microsoft</p>
+                <p class="edu-card__desc">Covers Azure services, networking, storage and security fundamentals.</p>
+                <p class="edu-card__meta"><span>Feb 2025</span></p>
+              </div>
+            </article>
+            <article class="edu-card edu-card--cert reveal">
+              <div class="edu-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14.5L7 22l5-3 5 3-1.5-7.5"/></svg></div>
+              <div>
+                <h3>Getting Started with Full Stack Java Development</h3>
+                <p class="edu-card__org">Simplilearn</p>
+                <p class="edu-card__meta"><span>Jun 2025</span></p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--contact" id="contact">
+      <div class="container">
+        <div class="contact reveal">
+          <p class="eyebrow">06 · Contact</p>
+          <h2>Let's build something together.</h2>
+          <p class="contact__lead">
+            I'm happy to talk about frontend and full-stack roles, collaborations, or anything web.
+            The best way to reach me is email or LinkedIn.
+          </p>
+
+          <div class="contact__email">
+            <a href="mailto:omkarmalwatkar@gmail.com" class="contact__address">omkarmalwatkar@gmail.com</a>
+            <button type="button" class="btn btn--ghost btn--small" id="copy-email" data-email="omkarmalwatkar@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <span>Copy</span>
+            </button>
+          </div>
+
+          <div class="hero__cta contact__cta">
+            <a href="mailto:omkarmalwatkar@gmail.com?subject=Opportunity%20for%20Omkar" class="btn btn--primary">Send an email</a>
+            <a href="https://www.linkedin.com/in/omkar-malwadkar-462258253" target="_blank" rel="noopener" class="btn btn--ghost">Connect on LinkedIn</a>
+            <a href="assets/Omkar_Malwadkar_Resume.pdf" class="btn btn--ghost" download>Download résumé</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> Omkar Malwadkar. Built with HTML, CSS and JavaScript.</p>
+      <ul class="footer__links">
+        <li><a href="https://www.linkedin.com/in/omkar-malwadkar-462258253" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/omkarmalwadkar2004" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="mailto:omkarmalwatkar@gmail.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
