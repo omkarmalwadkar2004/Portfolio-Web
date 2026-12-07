@@ -107,10 +107,10 @@
   var rotator = document.getElementById('rotator');
   var words = [
     'content-driven websites',
-    'Next.js experiences',
-    'headless CMS platforms',
-    'SEO-friendly pages',
-    'full-stack web apps'
+    'agentic AI workflows',
+    'Next.js & NestJS apps',
+    'intelligent AI agents',
+    'headless CMS platforms'
   ];
 
   if (rotator) {
